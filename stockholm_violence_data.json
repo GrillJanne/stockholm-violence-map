@@ -12821,11 +12821,43 @@
       "longitude": 18.06938183451925,
       "location_confidence": 50,
       "improvement_method": "intelligent_distribution"
+    },
+    {
+      "id": 661212,
+      "datetime": "2026-11-29 10:18:38 +01:00",
+      "name": "29 november 04.44, Mord/dråp, Stockholm",
+      "summary": "En kvinna har hittats avliden på ett hotell i centrala Stockholm. Fem personer är i nuläget gripna i ärendet.",
+      "url": "/aktuellt/handelser/2026/november/29/29-november-04.44-morddrap-stockholm/",
+      "type": "Mord/dråp",
+      "location": {
+        "name": "Stockholms län",
+        "gps": "59.602496,18.138438"
+      },
+      "latitude": 59.32668517006739,
+      "longitude": 18.06678340213428,
+      "location_confidence": 50,
+      "improvement_method": "intelligent_distribution"
+    },
+    {
+      "id": 661224,
+      "datetime": "2026-11-29 7:38:35 +01:00",
+      "name": "29 november 00.57, Misshandel, Stockholm",
+      "summary": "Ordningsvakter larmar om bråk på en klubb i Stadshagen. Två kvinnor som är inblandade grips och är misstänkta för misshandel.",
+      "url": "/aktuellt/handelser/2026/november/29/29-november-00.57-misshandel-stockholm/",
+      "type": "Misshandel",
+      "location": {
+        "name": "Stockholms län",
+        "gps": "59.602496,18.138438"
+      },
+      "latitude": 59.33299555689724,
+      "longitude": 18.064237738479896,
+      "location_confidence": 50,
+      "improvement_method": "intelligent_distribution"
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T06:37:25.238722",
-    "total_events": 754,
+    "last_updated": "2026-11-29T20:11:30.183242",
+    "total_events": 756,
     "data_source": "polisen.se",
     "version": "2.0",
     "duplicate_removal": true,
