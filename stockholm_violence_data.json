@@ -12805,11 +12805,27 @@
       "longitude": 18.06419524472518,
       "location_confidence": 50,
       "improvement_method": "intelligent_distribution"
+    },
+    {
+      "id": 661216,
+      "datetime": "2026-11-29 7:05:55 +01:00",
+      "name": "29 november 04.31, Misshandel, Stockholm",
+      "summary": "Två personer uppges slåss utanför en klubb. En misstänkt grips i närområdet.",
+      "url": "/aktuellt/handelser/2026/november/29/29-november-04.31-misshandel-stockholm/",
+      "type": "Misshandel",
+      "location": {
+        "name": "Stockholms län",
+        "gps": "59.602496,18.138438"
+      },
+      "latitude": 59.32799478080527,
+      "longitude": 18.06938183451925,
+      "location_confidence": 50,
+      "improvement_method": "intelligent_distribution"
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T19:45:14.493675",
-    "total_events": 753,
+    "last_updated": "2026-11-29T06:37:25.238722",
+    "total_events": 754,
     "data_source": "polisen.se",
     "version": "2.0",
     "duplicate_removal": true,
