@@ -12869,11 +12869,27 @@
       "longitude": 18.07045700495156,
       "location_confidence": 50,
       "improvement_method": "intelligent_distribution"
+    },
+    {
+      "id": 661615,
+      "datetime": "2026-12-01 7:23:09 +01:00",
+      "name": "1 december 03.24, Olaga hot, Stockholm",
+      "summary": "En man ringde in till polisen angående att en man spottade på inringarens bil, samt uppförde sig hotfullt.",
+      "url": "/aktuellt/handelser/2026/december/1/1-december-03.24-olaga-hot-stockholm/",
+      "type": "Olaga hot",
+      "location": {
+        "name": "Stockholms län",
+        "gps": "59.602496,18.138438"
+      },
+      "latitude": 59.32440030485444,
+      "longitude": 18.07310587403001,
+      "location_confidence": 50,
+      "improvement_method": "intelligent_distribution"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T01:31:40.413519",
-    "total_events": 757,
+    "last_updated": "2026-12-02T01:45:43.177150",
+    "total_events": 758,
     "data_source": "polisen.se",
     "version": "2.0",
     "duplicate_removal": true,
