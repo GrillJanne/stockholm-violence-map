@@ -12885,11 +12885,75 @@
       "longitude": 18.07310587403001,
       "location_confidence": 50,
       "improvement_method": "intelligent_distribution"
+    },
+    {
+      "id": 661858,
+      "datetime": "2026-12-03 7:31:09 +01:00",
+      "name": "3 december 00.37, Misshandel, Stockholm",
+      "summary": "Polisen får in samtal från en kvinna i Kista som blivit smygfilmad av sin pojkvän.",
+      "url": "/aktuellt/handelser/2026/december/3/3-december-00.37-misshandel-stockholm/",
+      "type": "Misshandel",
+      "location": {
+        "name": "Stockholms län",
+        "gps": "59.602496,18.138438"
+      },
+      "latitude": 59.325637213012755,
+      "longitude": 18.06784909891975,
+      "location_confidence": 50,
+      "improvement_method": "intelligent_distribution"
+    },
+    {
+      "id": 661841,
+      "datetime": "2026-12-03 7:00:28 +01:00",
+      "name": "3 december 04.06, Olaga hot, Stockholm",
+      "summary": "En man grips i centrala Stockholm misstänkt för en rad brott.",
+      "url": "/aktuellt/handelser/2026/december/3/3-december-04.06-olaga-hot-stockholm/",
+      "type": "Olaga hot",
+      "location": {
+        "name": "Stockholms län",
+        "gps": "59.602496,18.138438"
+      },
+      "latitude": 59.328868710241025,
+      "longitude": 18.073511476624777,
+      "location_confidence": 50,
+      "improvement_method": "intelligent_distribution"
+    },
+    {
+      "id": 661823,
+      "datetime": "2026-12-02 20:16:38 +01:00",
+      "name": "2 december 19.02, Misshandel, grov, Stockholm",
+      "summary": "Polis kallas till ett flerbostadshus i Hökarängen efter larm om ett slagsmål.",
+      "url": "/aktuellt/handelser/2026/december/2/2-december-19.02-misshandel-grov-stockholm/",
+      "type": "Misshandel, grov",
+      "location": {
+        "name": "Stockholms län",
+        "gps": "59.602496,18.138438"
+      },
+      "latitude": 59.33143379500291,
+      "longitude": 18.073412335505164,
+      "location_confidence": 50,
+      "improvement_method": "intelligent_distribution"
+    },
+    {
+      "id": 661810,
+      "datetime": "2026-12-02 16:32:02 +01:00",
+      "name": "2 december 13.57, Misshandel, Stockholm",
+      "summary": "En man grips i Hökarängen misstänkt för att ha misshandlat sin flickvän.",
+      "url": "/aktuellt/handelser/2026/december/2/2-december-13.57-misshandel-stockholm/",
+      "type": "Misshandel",
+      "location": {
+        "name": "Stockholms län",
+        "gps": "59.602496,18.138438"
+      },
+      "latitude": 59.33021975810125,
+      "longitude": 18.068469962066292,
+      "location_confidence": 50,
+      "improvement_method": "intelligent_distribution"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T01:45:43.177150",
-    "total_events": 758,
+    "last_updated": "2026-12-03T06:41:38.732366",
+    "total_events": 762,
     "data_source": "polisen.se",
     "version": "2.0",
     "duplicate_removal": true,
