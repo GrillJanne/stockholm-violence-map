@@ -12981,11 +12981,43 @@
       "longitude": 18.063890733841387,
       "location_confidence": 50,
       "improvement_method": "intelligent_distribution"
+    },
+    {
+      "id": 662116,
+      "datetime": "2026-12-05 18:54:13 +01:00",
+      "name": "5 december 16.35, Misshandel, Stockholm",
+      "summary": "Två bilförare har stannat och börjat slåss med varandra på Johan Skyttes väg i Älvsjö.",
+      "url": "/aktuellt/handelser/2026/december/5/5-december-16.35-misshandel-stockholm/",
+      "type": "Misshandel",
+      "location": {
+        "name": "Stockholms län",
+        "gps": "59.602496,18.138438"
+      },
+      "latitude": 59.33151606550353,
+      "longitude": 18.06482223161628,
+      "location_confidence": 50,
+      "improvement_method": "intelligent_distribution"
+    },
+    {
+      "id": 662111,
+      "datetime": "2026-12-05 17:21:11 +01:00",
+      "name": "5 december 14.07, Misshandel, grov, Stockholm",
+      "summary": "Man knivhuggen i hiss Vårberg.",
+      "url": "/aktuellt/handelser/2026/december/5/5-december-14.07-misshandel-grov-stockholm/",
+      "type": "Misshandel, grov",
+      "location": {
+        "name": "Stockholms län",
+        "gps": "59.602496,18.138438"
+      },
+      "latitude": 59.326233951247154,
+      "longitude": 18.073450699659432,
+      "location_confidence": 50,
+      "improvement_method": "intelligent_distribution"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-05T06:55:56.430821",
-    "total_events": 764,
+    "last_updated": "2026-12-05T20:08:11.372011",
+    "total_events": 766,
     "data_source": "polisen.se",
     "version": "2.0",
     "duplicate_removal": true,
