@@ -12949,11 +12949,43 @@
       "longitude": 18.068469962066292,
       "location_confidence": 50,
       "improvement_method": "intelligent_distribution"
+    },
+    {
+      "id": 662089,
+      "datetime": "2026-12-05 7:39:05 +01:00",
+      "name": "5 december 00.12, Misshandel, Stockholm",
+      "summary": "En man grips efter att ha tagit strypgrepp på en annan man i Farsta.",
+      "url": "/aktuellt/handelser/2026/december/5/5-december-00.12-misshandel-stockholm/",
+      "type": "Misshandel",
+      "location": {
+        "name": "Stockholms län",
+        "gps": "59.602496,18.138438"
+      },
+      "latitude": 59.328508466562084,
+      "longitude": 18.068601191203708,
+      "location_confidence": 50,
+      "improvement_method": "intelligent_distribution"
+    },
+    {
+      "id": 662074,
+      "datetime": "2026-12-04 22:06:54 +01:00",
+      "name": "4 december 19.27, Misshandel, Stockholm",
+      "summary": "Okänd person misshandlas med sparkar och slag i Årsta.",
+      "url": "/aktuellt/handelser/2026/december/4/4-december-19.27-misshandel-stockholm/",
+      "type": "Misshandel",
+      "location": {
+        "name": "Stockholms län",
+        "gps": "59.602496,18.138438"
+      },
+      "latitude": 59.332434936476155,
+      "longitude": 18.063890733841387,
+      "location_confidence": 50,
+      "improvement_method": "intelligent_distribution"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-04T20:31:58.311643",
-    "total_events": 762,
+    "last_updated": "2026-12-05T06:55:56.430821",
+    "total_events": 764,
     "data_source": "polisen.se",
     "version": "2.0",
     "duplicate_removal": true,
