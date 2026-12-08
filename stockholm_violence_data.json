@@ -13013,11 +13013,59 @@
       "longitude": 18.073450699659432,
       "location_confidence": 50,
       "improvement_method": "intelligent_distribution"
+    },
+    {
+      "id": 662364,
+      "datetime": "2026-12-08 8:41:57 +01:00",
+      "name": "8 december 06.47, Misshandel, Stockholm",
+      "summary": "En lastbilschaufför parkerad vid Stadshuset blir påhoppad av en cyklist.",
+      "url": "/aktuellt/handelser/2026/december/8/8-december-06.47-misshandel-stockholm/",
+      "type": "Misshandel",
+      "location": {
+        "name": "Stockholms län",
+        "gps": "59.602496,18.138438"
+      },
+      "latitude": 59.33367387769798,
+      "longitude": 18.069477965529124,
+      "location_confidence": 50,
+      "improvement_method": "intelligent_distribution"
+    },
+    {
+      "id": 662346,
+      "datetime": "2026-12-08 7:08:39 +01:00",
+      "name": "8 december 01.29, Misshandel, grov, Stockholm",
+      "summary": "Ett slagsmål uppstår nära Stureplan i centrala Stockholm.",
+      "url": "/aktuellt/handelser/2026/december/8/8-december-01.29-misshandel-grov-stockholm/",
+      "type": "Misshandel, grov",
+      "location": {
+        "name": "Stockholms län",
+        "gps": "59.602496,18.138438"
+      },
+      "latitude": 59.33083917290575,
+      "longitude": 18.066714171734674,
+      "location_confidence": 50,
+      "improvement_method": "intelligent_distribution"
+    },
+    {
+      "id": 662341,
+      "datetime": "2026-12-08 6:57:44 +01:00",
+      "name": "8 december 04.55, Misshandel, Stockholm",
+      "summary": "En kvinna boende på Södermalm grips misstänkt för misshandel.",
+      "url": "/aktuellt/handelser/2026/december/8/8-december-04.55-misshandel-stockholm/",
+      "type": "Misshandel",
+      "location": {
+        "name": "Stockholms län",
+        "gps": "59.602496,18.138438"
+      },
+      "latitude": 59.3263536757494,
+      "longitude": 18.06591344272523,
+      "location_confidence": 50,
+      "improvement_method": "intelligent_distribution"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-08T01:38:42.070853",
-    "total_events": 766,
+    "last_updated": "2026-12-08T17:55:42.661332",
+    "total_events": 769,
     "data_source": "polisen.se",
     "version": "2.0",
     "duplicate_removal": true,
