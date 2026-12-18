@@ -13061,11 +13061,27 @@
       "longitude": 18.06591344272523,
       "location_confidence": 50,
       "improvement_method": "intelligent_distribution"
+    },
+    {
+      "id": 663840,
+      "datetime": "2026-12-18 19:28:18 +01:00",
+      "name": "18 december 18.32, Misshandel, Stockholm",
+      "summary": "Polisen larmas till Gröndal efter ett larm om att en passagerare slagit en bussförare.",
+      "url": "/aktuellt/handelser/2026/december/18/18-december-18.32-misshandel-stockholm/",
+      "type": "Misshandel",
+      "location": {
+        "name": "Stockholms län",
+        "gps": "59.602496,18.138438"
+      },
+      "latitude": 59.33021712588072,
+      "longitude": 18.067162552390023,
+      "location_confidence": 50,
+      "improvement_method": "intelligent_distribution"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-18T12:17:30.929632",
-    "total_events": 769,
+    "last_updated": "2026-12-18T21:44:07.274906",
+    "total_events": 770,
     "data_source": "polisen.se",
     "version": "2.0",
     "duplicate_removal": true,
