@@ -13077,11 +13077,43 @@
       "longitude": 18.067162552390023,
       "location_confidence": 50,
       "improvement_method": "intelligent_distribution"
+    },
+    {
+      "id": 663877,
+      "datetime": "2026-12-19 8:49:43 +01:00",
+      "name": "19 december 05.25, Misshandel, Stockholm",
+      "summary": "Personal på ett hotell på Södermalm ringer in om bråk i ett av rummen.",
+      "url": "/aktuellt/handelser/2026/december/19/19-december-05.25-misshandel-stockholm/",
+      "type": "Misshandel",
+      "location": {
+        "name": "Stockholms län",
+        "gps": "59.602496,18.138438"
+      },
+      "latitude": 59.32851781685675,
+      "longitude": 18.072259415296763,
+      "location_confidence": 50,
+      "improvement_method": "intelligent_distribution"
+    },
+    {
+      "id": 663874,
+      "datetime": "2026-12-19 8:13:50 +01:00",
+      "name": "19 december 00.52, Misshandel, Stockholm",
+      "summary": "Polisen får in samtal om bråk i en lägenhet i Hässelby strand.",
+      "url": "/aktuellt/handelser/2026/december/19/19-december-00.52-misshandel-stockholm/",
+      "type": "Misshandel",
+      "location": {
+        "name": "Stockholms län",
+        "gps": "59.602496,18.138438"
+      },
+      "latitude": 59.33320129334408,
+      "longitude": 18.067783544469762,
+      "location_confidence": 50,
+      "improvement_method": "intelligent_distribution"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-19T04:35:53.466419",
-    "total_events": 770,
+    "last_updated": "2026-12-19T11:43:10.857028",
+    "total_events": 772,
     "data_source": "polisen.se",
     "version": "2.0",
     "duplicate_removal": true,
