@@ -13109,11 +13109,43 @@
       "longitude": 18.067783544469762,
       "location_confidence": 50,
       "improvement_method": "intelligent_distribution"
+    },
+    {
+      "id": 663931,
+      "datetime": "2026-12-20 7:41:16 +01:00",
+      "name": "20 december 04.35, Misshandel, Stockholm",
+      "summary": "En person utsatt för misshandel i Sätra",
+      "url": "/aktuellt/handelser/2026/december/20/20-december-04.35-misshandel-stockholm/",
+      "type": "Misshandel",
+      "location": {
+        "name": "Stockholms län",
+        "gps": "59.602496,18.138438"
+      },
+      "latitude": 59.331416351559305,
+      "longitude": 18.071887848108755,
+      "location_confidence": 50,
+      "improvement_method": "intelligent_distribution"
+    },
+    {
+      "id": 663930,
+      "datetime": "2026-12-20 7:33:51 +01:00",
+      "name": "20 december 02.07, Misshandel, Stockholm",
+      "summary": "En person utsatt för misshandel av en annan",
+      "url": "/aktuellt/handelser/2026/december/20/20-december-02.07-misshandel-stockholm/",
+      "type": "Misshandel",
+      "location": {
+        "name": "Stockholms län",
+        "gps": "59.602496,18.138438"
+      },
+      "latitude": 59.32999066781803,
+      "longitude": 18.071764815211388,
+      "location_confidence": 50,
+      "improvement_method": "intelligent_distribution"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-20T04:23:25.380694",
-    "total_events": 772,
+    "last_updated": "2026-12-20T11:50:41.380330",
+    "total_events": 774,
     "data_source": "polisen.se",
     "version": "2.0",
     "duplicate_removal": true,
