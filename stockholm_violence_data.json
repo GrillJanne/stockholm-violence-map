@@ -13141,11 +13141,59 @@
       "longitude": 18.071764815211388,
       "location_confidence": 50,
       "improvement_method": "intelligent_distribution"
+    },
+    {
+      "id": 664143,
+      "datetime": "2026-12-22 10:07:08 +01:00",
+      "name": "22 december 09.09, Mord/dråp, Stockholms län",
+      "summary": "En död man påträffas i ett buskage på Södermalm.",
+      "url": "/aktuellt/handelser/2026/december/22/22-december-09.09-morddrap-stockholms-lan/",
+      "type": "Mord/dråp",
+      "location": {
+        "name": "Stockholms län",
+        "gps": "59.602496,18.138438"
+      },
+      "latitude": 59.33391659249174,
+      "longitude": 18.065752981643595,
+      "location_confidence": 50,
+      "improvement_method": "intelligent_distribution"
+    },
+    {
+      "id": 664123,
+      "datetime": "2026-12-22 8:33:33 +01:00",
+      "name": "22 december 07.21, Rån, Stockholm",
+      "summary": "En anställd på ett hotell på Kungsholmen ringer polisen och säger att en kvinna har slitit av henne ett guldsmycke.",
+      "url": "/aktuellt/handelser/2026/december/22/22-december-07.21-ran-stockholm/",
+      "type": "Rån",
+      "location": {
+        "name": "Stockholms län",
+        "gps": "59.602496,18.138438"
+      },
+      "latitude": 59.33047216261558,
+      "longitude": 18.065434117605385,
+      "location_confidence": 50,
+      "improvement_method": "intelligent_distribution"
+    },
+    {
+      "id": 664113,
+      "datetime": "2026-12-22 7:28:56 +01:00",
+      "name": "22 december 04.57, Misshandel, grov, Stockholm",
+      "summary": "Polis kallas till en lägenhet i Spånga där det har varit ett bråk. En man har skador i huvudet.",
+      "url": "/aktuellt/handelser/2026/december/22/22-december-04.57-misshandel-grov-stockholm/",
+      "type": "Misshandel, grov",
+      "location": {
+        "name": "Stockholms län",
+        "gps": "59.602496,18.138438"
+      },
+      "latitude": 59.33291547851018,
+      "longitude": 18.068855008544578,
+      "location_confidence": 50,
+      "improvement_method": "intelligent_distribution"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-22T00:14:33.249024",
-    "total_events": 774,
+    "last_updated": "2026-12-22T13:43:59.316815",
+    "total_events": 777,
     "data_source": "polisen.se",
     "version": "2.0",
     "duplicate_removal": true,
