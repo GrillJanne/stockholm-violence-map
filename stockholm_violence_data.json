@@ -13189,11 +13189,27 @@
       "longitude": 18.068855008544578,
       "location_confidence": 50,
       "improvement_method": "intelligent_distribution"
+    },
+    {
+      "id": 665258,
+      "datetime": "2026-12-23 7:40:19 +01:00",
+      "name": "23 december 04.14, Mordbrand, Stockholm",
+      "summary": "Det har brunnit i flera parkerade bilar i ett garage i Skarpnäck.",
+      "url": "/aktuellt/handelser/2026/december/23/23-december-04.14-mordbrand-stockholm/",
+      "type": "Mordbrand",
+      "location": {
+        "name": "Stockholms län",
+        "gps": "59.602496,18.138438"
+      },
+      "latitude": 59.33240429535542,
+      "longitude": 18.06850570956405,
+      "location_confidence": 50,
+      "improvement_method": "intelligent_distribution"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-23T05:28:52.235374",
-    "total_events": 777,
+    "last_updated": "2026-12-23T13:25:10.709482",
+    "total_events": 778,
     "data_source": "polisen.se",
     "version": "2.0",
     "duplicate_removal": true,
