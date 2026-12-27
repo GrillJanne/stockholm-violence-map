@@ -13205,11 +13205,27 @@
       "longitude": 18.06850570956405,
       "location_confidence": 50,
       "improvement_method": "intelligent_distribution"
+    },
+    {
+      "id": 665442,
+      "datetime": "2026-12-27 4:33:32 +01:00",
+      "name": "27 december 03.17, Mord/dråp, Stockholm",
+      "summary": "Larm om skjutning i Tallkrogen.",
+      "url": "/aktuellt/handelser/2026/december/27/27-december-03.17-morddrap-stockholm/",
+      "type": "Mord/dråp",
+      "location": {
+        "name": "Stockholms län",
+        "gps": "59.602496,18.138438"
+      },
+      "latitude": 59.33386533673786,
+      "longitude": 18.064827214448822,
+      "location_confidence": 50,
+      "improvement_method": "intelligent_distribution"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-27T05:01:06.771104",
-    "total_events": 778,
+    "last_updated": "2026-12-27T12:53:41.615709",
+    "total_events": 779,
     "data_source": "polisen.se",
     "version": "2.0",
     "duplicate_removal": true,
