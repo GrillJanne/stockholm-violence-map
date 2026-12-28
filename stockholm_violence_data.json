@@ -13221,11 +13221,43 @@
       "longitude": 18.064827214448822,
       "location_confidence": 50,
       "improvement_method": "intelligent_distribution"
+    },
+    {
+      "id": 665555,
+      "datetime": "2026-12-28 12:30:44 +01:00",
+      "name": "28 december 09.32, Olaga intrång, Stockholm",
+      "summary": "En person har brutit sig in i en fastighet på Tjärhovsgatan genom att krossa ett fönster på ett tak.",
+      "url": "/aktuellt/handelser/2026/december/28/28-december-09.32-olaga-intrang-stockholm/",
+      "type": "Olaga intrång",
+      "location": {
+        "name": "Stockholms län",
+        "gps": "59.602496,18.138438"
+      },
+      "latitude": 59.32660119254811,
+      "longitude": 18.06796434725707,
+      "location_confidence": 50,
+      "improvement_method": "intelligent_distribution"
+    },
+    {
+      "id": 665529,
+      "datetime": "2026-12-28 8:00:12 +01:00",
+      "name": "28 december 02.12, Misshandel, Stockholm",
+      "summary": "En man grips efter en misstänkt misshandel i Kungsträdgården.",
+      "url": "/aktuellt/handelser/2026/december/28/28-december-02.12-misshandel-stockholm/",
+      "type": "Misshandel",
+      "location": {
+        "name": "Stockholms län",
+        "gps": "59.602496,18.138438"
+      },
+      "latitude": 59.33087061148109,
+      "longitude": 18.06463359849698,
+      "location_confidence": 50,
+      "improvement_method": "intelligent_distribution"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-28T05:35:37.865404",
-    "total_events": 779,
+    "last_updated": "2026-12-28T15:57:45.809999",
+    "total_events": 781,
     "data_source": "polisen.se",
     "version": "2.0",
     "duplicate_removal": true,
