@@ -13269,11 +13269,27 @@
       "longitude": 18.071075707180704,
       "location_confidence": 50,
       "improvement_method": "intelligent_distribution"
+    },
+    {
+      "id": 665627,
+      "datetime": "2026-12-29 7:23:53 +01:00",
+      "name": "29 december 00.51, Misshandel, Stockholm",
+      "summary": "Två män sågs slåss på Södermalm. När polisen anlände upprättades en anmälan samt en motanmälan om misshandel.",
+      "url": "/aktuellt/handelser/2026/december/29/29-december-00.51-misshandel-stockholm/",
+      "type": "Misshandel",
+      "location": {
+        "name": "Stockholms län",
+        "gps": "59.602496,18.138438"
+      },
+      "latitude": 59.32928535419277,
+      "longitude": 18.06982377100033,
+      "location_confidence": 50,
+      "improvement_method": "intelligent_distribution"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-29T01:37:34.147600",
-    "total_events": 782,
+    "last_updated": "2026-12-29T14:45:56.046903",
+    "total_events": 783,
     "data_source": "polisen.se",
     "version": "2.0",
     "duplicate_removal": true,
