@@ -13253,11 +13253,27 @@
       "longitude": 18.06463359849698,
       "location_confidence": 50,
       "improvement_method": "intelligent_distribution"
+    },
+    {
+      "id": 665596,
+      "datetime": "2026-12-28 19:28:15 +01:00",
+      "name": "28 december 17.50, Misshandel, grov, Stockholm",
+      "summary": "Polis kallas till området kring Hagsätra centrum med anledning av pågående slagsmål.",
+      "url": "/aktuellt/handelser/2026/december/28/28-december-17.50-misshandel-grov-stockholm/",
+      "type": "Misshandel, grov",
+      "location": {
+        "name": "Stockholms län",
+        "gps": "59.602496,18.138438"
+      },
+      "latitude": 59.33045214514141,
+      "longitude": 18.071075707180704,
+      "location_confidence": 50,
+      "improvement_method": "intelligent_distribution"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-28T15:57:45.809999",
-    "total_events": 781,
+    "last_updated": "2026-12-29T01:37:34.147600",
+    "total_events": 782,
     "data_source": "polisen.se",
     "version": "2.0",
     "duplicate_removal": true,
