@@ -13301,11 +13301,27 @@
       "longitude": 18.0710541366442,
       "location_confidence": 50,
       "improvement_method": "intelligent_distribution"
+    },
+    {
+      "id": 665800,
+      "datetime": "2026-12-30 21:51:44 +01:00",
+      "name": "30 december 21.11, Misshandel, Stockholm",
+      "summary": "Ett butiksbiträde i Rinkeby blir attackerad när han nekar två personer som vill betala för sina varor under morgondagen.",
+      "url": "/aktuellt/handelser/2026/december/30/30-december-21.11-misshandel-stockholm/",
+      "type": "Misshandel",
+      "location": {
+        "name": "Stockholms län",
+        "gps": "59.602496,18.138438"
+      },
+      "latitude": 59.33285504465242,
+      "longitude": 18.07268580266635,
+      "location_confidence": 50,
+      "improvement_method": "intelligent_distribution"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-30T13:53:57.061328",
-    "total_events": 784,
+    "last_updated": "2026-12-30T23:37:46.797861",
+    "total_events": 785,
     "data_source": "polisen.se",
     "version": "2.0",
     "duplicate_removal": true,
