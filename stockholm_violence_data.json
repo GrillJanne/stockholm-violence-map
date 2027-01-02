@@ -13317,11 +13317,59 @@
       "longitude": 18.07268580266635,
       "location_confidence": 50,
       "improvement_method": "intelligent_distribution"
+    },
+    {
+      "id": 665962,
+      "datetime": "2027-01-02 11:29:29 +01:00",
+      "name": "2 januari 10.14, Olaga intrång, Stockholm",
+      "summary": "Ett vittne iakttar en person som har brutit sig in i en byggnad på Hjorthagens IP.",
+      "url": "/aktuellt/handelser/2027/januari/2/2-januari-10.14-olaga-intrang-stockholm/",
+      "type": "Olaga intrång",
+      "location": {
+        "name": "Stockholms län",
+        "gps": "59.602496,18.138438"
+      },
+      "latitude": 59.326404913268426,
+      "longitude": 18.068250238641056,
+      "location_confidence": 50,
+      "improvement_method": "intelligent_distribution"
+    },
+    {
+      "id": 665958,
+      "datetime": "2027-01-02 8:41:14 +01:00",
+      "name": "2 januari 07.17, Olaga intrång, Stockholm",
+      "summary": "Polisen får in samtal om ett inbrott i en lägenhet i Gamla stan.",
+      "url": "/aktuellt/handelser/2027/januari/2/2-januari-07.17-olaga-intrang-stockholm/",
+      "type": "Olaga intrång",
+      "location": {
+        "name": "Stockholms län",
+        "gps": "59.602496,18.138438"
+      },
+      "latitude": 59.3305338816759,
+      "longitude": 18.065005521930463,
+      "location_confidence": 50,
+      "improvement_method": "intelligent_distribution"
+    },
+    {
+      "id": 665941,
+      "datetime": "2027-01-02 6:59:32 +01:00",
+      "name": "2 januari 02.23, Misshandel, Stockholm",
+      "summary": "Två kvinnor hamnar i slagsmål i en hotellobby i Kista.",
+      "url": "/aktuellt/handelser/2027/januari/2/2-januari-02.23-misshandel-stockholm/",
+      "type": "Misshandel",
+      "location": {
+        "name": "Stockholms län",
+        "gps": "59.602496,18.138438"
+      },
+      "latitude": 59.32871704792116,
+      "longitude": 18.065672116106175,
+      "location_confidence": 50,
+      "improvement_method": "intelligent_distribution"
     }
   ],
   "metadata": {
-    "last_updated": "2027-01-02T05:31:34.707160",
-    "total_events": 785,
+    "last_updated": "2027-01-02T13:18:00.990784",
+    "total_events": 788,
     "data_source": "polisen.se",
     "version": "2.0",
     "duplicate_removal": true,
